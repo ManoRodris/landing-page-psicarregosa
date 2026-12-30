@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: "Qual o valor das sessões?",
-    a: "O valor vai variar dependendo da duração e frequência das sessões. Como base, sessões semanais de 50min custam 100 reais cada.",
+    a: "Para acompanhamento contínuo ou outros formatos, o valor é ajustado conforme a frequência e condição do paciente. Como referência, a sessão avulsa de 50 minutos custa R$ 150.",
   },
   {
     q: "Aceita plano de saúde?",
